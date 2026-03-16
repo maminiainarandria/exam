@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tokymahery Ramarozaka</title>
+    <!-- cdn font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- css link -->
+    <link rel="stylesheet" href="tolotra.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo_site">
+            <a href="#"> <img src="./assets/images/logo.png" alt=""></a>
+        </div>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="../examenWeb/components/blog.html">BLOG</a></li>
+                <li><a href="">COURSES</a></li>
+                <li><a href="">TESTIMONIALS</a></li>
+                <li><a href="">RESEARCH</a></li>
+                <li><a href="">CONTACT</a></li>
+            </ul>
+        </nav>
+
+        <div class="search">
+            <input type="search" placeholder="Search anything...">
+            <i class="fa-solid fa-basket-shopping" id="basket"></i>
+        </div>
+    </header>
+
+    <main>
+        <section class="home">
+            <div class="profil">
+                <h5><span>PORTFOLIO & SERVICES</span></h5>
+                <h1>Tokimahery <br><span>Ramarozaka</span></h1>
+                <h5>CONSULTANT-TEACHER-DEVELOPER-TRANSLATOR-PHD</h5>
+                <p>Bridging knowledge across disciplines — from cutting-edge software development to academic research
+                    and multilingual expertise.</p>
+
+                <div class="button">
+                    <button class="btn btn-red"><a href="./components/courses.html">Book a course</a></button>
+                    <button class="btn btn-border"><a href="">About me</a></button>
+                </div>
+
+                <div class="call_action">
+                    <h6>ASK FOR COLLABORATION <i class="fa-solid fa-arrow-right"></i></h6>
+                </div>
+                <div class="social_media">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-square-linkedin"></i>
+                </div>
+            </div>
+            <div class="profil_img">
+                <img src="./assets/images/square-image.jpg" alt="">
+            </div>
+        </section>
+
+        <!-- about me -->
+        <section class="about_me">
+
+            <div class="about_left">
+                <p>WHO I AM</p>
+                <h2>About <br> <span>me</span></h2>
+            </div>
+
+            <div class="about_right">
+                <div class="aboutMe_part">
+                    <p id="aboutMe_part1"></p>
+                    <p id="aboutMe_part2"></p>
+                    <hr>
+                </div>
+
+                <div id="overview" class="overviews"></div>
+
+            </div>
+
+        </section>
+
+        <!-- section types courses -->
+
+        <section class="type_courses">
+            <div class="type_courses_title">
+                <p>LEARNING</p>
+                <h2>Courses <span>online</span><br>and offline</h2>
+            </div>
+
+            <div class="type_courses_cards">
+                <div class="course_card">
+                    <button class="btn-red">Development</button>
+                    <h4>Web Development Fundamentals</h4>
+                    <hr>
+                    <div class="about_course">
+                        <p>Online</p>
+                        <p>8 weeks</p>
+                    </div>
+                </div>
+                <div class="course_card">
+                    <button class="btn-dark">Translation</button>
+                    <h4>Technical Translation Masterclass</h4>
+                    <hr>
+                    <div class="about_course">
+                        <p>Hybrid</p>
+                        <p>6 weeks</p>
+                    </div>
+                </div>
+                <div class="course_card">
+                    <button class="btn-dark">Research</button>
+                    <h4>Academic Writing & Methodology</h4>
+                    <hr>
+                    <div class="about_course">
+                        <p>Offline</p>
+                        <p>10 weeks</p>
+                    </div>
+                </div>
+            </div>
+            <div class="call_action get_course">
+                <h6>VIEW ALL COURSES <i class="fa-solid fa-arrow-right"></i></h6>
+            </div>
+
+        </section>
+
+        <!-- section experience -->
+        <section class="experiences">
+            <div class="experience_title">
+                <p>BACKGROUND</p>
+                <h2>Experience</h2>
+            </div>
+            <div id="experiencesContainer" class="experiencesContainer"></div>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <div class="footer">
+            <h2>Rady to collaborate?</h2>
+            <p>Whether you're looking for a course, a consultation, or a translation - let's talk.</p>
+            <button>GET IN TOUCH</button>
+        </div>
+    </footer>
+
+
+    <!-- data.js -->
+    <script src="tokimahery.data.js"></script>
+    <!-- script.js -->
+    <script type="module" src="tolotra.js"></script>
+</body>
+
+</html>
